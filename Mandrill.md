@@ -16,7 +16,7 @@ There is a “low risk” and a “high risk” template. Both templates receive
 
 Also SURVEY_SCORE can be used to show/hide the dependency warning:
 
-`*|IF:SURVEY_SCORE >= 20|*
+`*|IF:SURVEY_SCORE >= 20|*`
 
 Dude, you drink way too much!
 
