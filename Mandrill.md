@@ -17,12 +17,15 @@ There is a “low risk” and a “high risk” template. Both templates receive
 Also SURVEY_SCORE can be used to show/hide the dependency warning:
 
 `*|IF:SURVEY_SCORE >= 20|*
+
 Dude, you drink way too much!
+
 `*|END:IF|*`
+
 RISK_FACTOR options (by Q2 daily score answer):
 
-0: 'unlikely', // 1 or 2
-1: 'twice as likely', // 3 or 4
-2: '3 times more likely', // 5 or 6
-3: '4-6 times more likely', // 7, 8 or 9
-4: '7 times more likely' // 10 or more
+* 0: 'unlikely', // 1 or 2
+* 1: 'twice as likely', // 3 or 4
+* 2: '3 times more likely', // 5 or 6
+* 3: '4-6 times more likely', // 7, 8 or 9
+* 4: '7 times more likely' // 10 or more
